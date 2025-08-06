@@ -12,7 +12,7 @@ public class CreateBookEndpoint : Endpoint<Book, Book>
 
     public override void Configure()
     {
-        Post("/books");
+        Post ("/Books");
         AllowAnonymous();
     }
 

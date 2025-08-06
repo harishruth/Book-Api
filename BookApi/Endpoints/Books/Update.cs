@@ -13,7 +13,7 @@ public class UpdateBookEndpoint : Endpoint<Book>
 
     public override void Configure()
     {
-        Put("/books/{id}");
+        Put ("/books/{id}");
         AllowAnonymous();
     }
 

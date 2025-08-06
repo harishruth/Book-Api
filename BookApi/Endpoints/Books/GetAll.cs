@@ -19,7 +19,7 @@ public class GetAllBooksRequest
 
     public override void Configure()
     {
-        Get("/api/books");
+        Get ("/allbooks");
         AllowAnonymous();
     }
 

@@ -12,7 +12,7 @@ public class DeleteBookEndpoint : EndpointWithoutRequest<Book>
 
     public override void Configure()
     {
-        Delete("/books/{id}");
+        Delete ("/books/{id}");
         AllowAnonymous();
     }
 

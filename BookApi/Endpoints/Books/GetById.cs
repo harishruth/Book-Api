@@ -12,7 +12,7 @@ public class GetBookByIdEndpoint : EndpointWithoutRequest<Book>
 
     public override void Configure()
     {
-        Get("/books/{id}");
+        Get("/books/{id:int}");
         AllowAnonymous();
     }
 
